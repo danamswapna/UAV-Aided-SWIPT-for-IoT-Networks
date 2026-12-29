@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "num_nodes": 15,
+  "area_size": 800,
+  "H": 50.0,
+  "alpha": 2.2,
+  "ch_power_gain_dB": -20,
+  "P_tx_W": 1.0,
+  "eta_eh": 0.6,
+  "rho_info": 0.5,
+  "N_slots": 330,
+  "dt": 0.5,
+  "v_max": 25.0,
+  "noise_power_W": 1e-13,
+  "min_rate_bps": 10000.0,
+  "pmin_W": [
+    1e-09,
+    5e-09
+  ],
+  "deadline_slots": [
+    40,
+    260
+  ],
+  "start": [
+    50.0,
+    50.0
+  ],
+  "end": [
+    750.0,
+    750.0
+  ]
+}
